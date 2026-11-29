@@ -4,6 +4,12 @@ Hotel Aurora is a **fictional hotel** created as a personal experimental web-dev
 
 The project was developed to experiment with website structure, styling, interactive elements, and a multi-page layout.
 
+## Live Demo
+
+You can visit the website here:
+
+**[Hotel Aurora – Live Website](https://GiuseppeTornello.github.io/hotel-aurora/)**
+
 ## Technologies
 
 - HTML
