@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galleria — Hotel Aurora</title>
+  <meta name="description" content="Esplora la galleria fotografica dell'Hotel Aurora: camere, ristorante, vista mare e i paesaggi della Riviera Ligure.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Lightbox */
+    .lightbox-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(10,20,30,0.92);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+    }
+    .lightbox-overlay.open { opacity: 1; pointer-events: all; }
+
+    .lightbox-inner {
+      max-width: 900px;
+      width: 100%;
+      position: relative;
+    }
+
+    .lightbox-img {
+      width: 100%;
+      max-height: 80vh;
+      object-fit: contain;
+      border-radius: 12px;
+      transform: scale(0.92);
+      transition: transform 0.35s cubic-bezier(0.34,1.56,0.64,1);
+    }
+    .lightbox-overlay.open .lightbox-img { transform: scale(1); }
+
+    .lightbox-caption {
+      color: white;
+      text-align: center;
+      padding: 20px 0 0;
+    }
+    .lightbox-caption h3 { font-size: 1.3rem; color: white; margin-bottom: 4px; }
+    .lightbox-caption p  { font-size: 0.88rem; color: rgba(255,255,255,0.6); margin: 0; }
+
+    .lightbox-close {
+      position: absolute;
+      top: -16px; right: -16px;
+      background: white;
+      border: none;
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      font-size: 1.1rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+      z-index: 1;
+    }
+    .lightbox-close:hover { background: var(--gold); }
+
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      color: white;
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+    .lightbox-nav:hover { background: rgba(255,255,255,0.3); }
+    .lightbox-prev { left: -56px; }
+    .lightbox-next { right: -56px; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header scrolled" id="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="imm_hotel/logo.png" alt="Hotel Aurora" class="brand-logo">
+      <div class="brand-text">
+        <span class="brand-name" style="color:var(--sky-deep)">Hotel Aurora</span>
+        <span class="brand-stars">★★★★</span>
+      </div>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Menu">☰</button>
+    <nav id="site-nav" class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="camere.html">Camere</a></li>
+        <li><a href="ristorante.html">Ristorante</a></li>
+        <li><a href="galleria.html" class="active">Galleria</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="nav-cta">Prenota</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<div style="background: linear-gradient(135deg, var(--sky-deep), #2a5a7a); padding: 100px 0 56px;">
+  <div class="container">
+    <span class="label" style="color: var(--gold);">Le nostre fotografie</span>
+    <h1 style="font-size: clamp(2.2rem, 5vw, 3.5rem); color: white; margin: 8px 0 12px;">Galleria</h1>
+    <p style="color: rgba(255,255,255,0.72); font-size: 1.05rem; max-width: 500px;">
+      Lasciati ispirare dalla bellezza della Riviera Ligure e dall'atmosfera unica del nostro hotel.
+    </p>
+  </div>
+</div>
+
+<!-- GALLERIA -->
+<main class="section">
+  <div class="container">
+
+    <div class="gallery-grid" id="gallery-grid">
+
+      <div class="gallery-item wide fade-up" data-index="0">
+        <img src="imm_hotel/galleria/galleria_01.png" alt="Vista panoramica sul Golfo Ligure">
+        <div class="gallery-caption">
+          <h3>Vista panoramica sul Golfo</h3>
+          <p>L'orizzonte del Mediterraneo si apre davanti a noi ogni mattina</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up" data-index="1" style="transition-delay:.05s">
+        <img src="imm_hotel/galleria/galleria_02.png" alt="La nostra hall elegante">
+        <div class="gallery-caption">
+          <h3>Hall dell'hotel</h3>
+          <p>Un ingresso caldo e raffinato vi accoglie dal primo momento</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up" data-index="2" style="transition-delay:.10s">
+        <img src="imm_hotel/galleria/galleria_03.png" alt="Terrazza con vista mare">
+        <div class="gallery-caption">
+          <h3>Terrazza panoramica</h3>
+          <p>Il posto perfetto per un aperitivo al tramonto</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up" data-index="3" style="transition-delay:.15s">
+        <img src="imm_hotel/galleria/galleria_04.png" alt="Camera Matrimoniale di lusso">
+        <div class="gallery-caption">
+          <h3>Camera Matrimoniale</h3>
+          <p>Eleganza e comfort si fondono in ogni dettaglio</p>
+        </div>
+      </div>
+
+      <div class="gallery-item wide fade-up" data-index="4" style="transition-delay:.20s">
+        <img src="imm_hotel/galleria/galleria_05.png" alt="Sala ristorante vista mare">
+        <div class="gallery-caption">
+          <h3>Sala Ristorante</h3>
+          <p>Cucina mediterranea autentica in un'atmosfera di classe</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up" data-index="5" style="transition-delay:.25s">
+        <img src="imm_hotel/galleria/galleria_06.png" alt="Suite Vista Mare - terrazza privata">
+        <div class="gallery-caption">
+          <h3>Terrazza della Suite</h3>
+          <p>La terrazza privata della nostra suite, un privilegio unico</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up" data-index="6" style="transition-delay:.30s">
+        <img src="imm_hotel/galleria/galleria_07.png" alt="Spiaggia convenzionata al tramonto">
+        <div class="gallery-caption">
+          <h3>Spiaggia al tramonto</h3>
+          <p>La spiaggia convenzionata riservata ai nostri ospiti</p>
+        </div>
+      </div>
+
+      <div class="gallery-item fade-up" data-index="7" style="transition-delay:.35s">
+        <img src="imm_hotel/galleria/galleria_08.png" alt="Colazione in terrazza">
+        <div class="gallery-caption">
+          <h3>Colazione in terrazza</h3>
+          <p>Inizia la giornata con una colazione con vista sul mare</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</main>
+
+<!-- LIGHTBOX -->
+<div class="lightbox-overlay" id="lightbox-overlay">
+  <div class="lightbox-inner">
+    <button class="lightbox-close" id="lightbox-close">✕</button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev">‹</button>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next">›</button>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="">
+    <div class="lightbox-caption">
+      <h3 id="lightbox-title"></h3>
+      <p id="lightbox-desc"></p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-brand-name">Hotel Aurora</span>
+        <span class="footer-stars">★ ★ ★ ★</span>
+        <p>Un angolo di paradiso sulla Riviera Ligure. Ospitalità, eleganza e vista mare da oltre trent'anni.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigazione</h4>
+        <a href="camere.html">Camere & Suite</a>
+        <a href="ristorante.html">Ristorante</a>
+        <a href="galleria.html">Galleria Foto</a>
+        <a href="contatti.html">Contatti</a>
+      </div>
+      <div class="footer-col">
+        <h4>Informazioni</h4>
+        <p>Via Aurora, 14<br>Riviera Ligure, GE</p>
+        <p>+39 010 123 4567</p>
+        <p>info@hotelauroraliguria.it</p>
+      </div>
+      <div class="footer-col">
+        <h4>Orari</h4>
+        <p>Check-in: 14:00 – 22:00</p>
+        <p>Check-out: entro le 11:00</p>
+        <p>Reception 24h</p>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> Hotel Aurora · Tutti i diritti riservati</span>
+      <span>P.IVA 01234567890</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+  // Lightbox
+  const galleryItems = document.querySelectorAll(".gallery-item");
+  const overlay      = document.getElementById("lightbox-overlay");
+  const lbImg        = document.getElementById("lightbox-img");
+  const lbTitle      = document.getElementById("lightbox-title");
+  const lbDesc       = document.getElementById("lightbox-desc");
+  let currentIdx = 0;
+
+  const itemsData = Array.from(galleryItems).map(item => ({
+    src:   item.querySelector("img").src,
+    alt:   item.querySelector("img").alt,
+    title: item.querySelector("h3")?.textContent || "",
+    desc:  item.querySelector("p")?.textContent || ""
+  }));
+
+  function showLightbox(idx) {
+    currentIdx = (idx + itemsData.length) % itemsData.length;
+    const d = itemsData[currentIdx];
+    lbImg.src   = d.src;
+    lbImg.alt   = d.alt;
+    lbTitle.textContent = d.title;
+    lbDesc.textContent  = d.desc;
+    overlay.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    overlay.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  galleryItems.forEach((item, i) => {
+    item.addEventListener("click", () => showLightbox(i));
+  });
+
+  document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
+  document.getElementById("lightbox-prev").addEventListener("click", () => showLightbox(currentIdx - 1));
+  document.getElementById("lightbox-next").addEventListener("click", () => showLightbox(currentIdx + 1));
+
+  overlay.addEventListener("click", (e) => { if (e.target === overlay) closeLightbox(); });
+
+  document.addEventListener("keydown", (e) => {
+    if (!overlay.classList.contains("open")) return;
+    if (e.key === "Escape")     closeLightbox();
+    if (e.key === "ArrowLeft")  showLightbox(currentIdx - 1);
+    if (e.key === "ArrowRight") showLightbox(currentIdx + 1);
+  });
+</script>
+</body>
+</html>

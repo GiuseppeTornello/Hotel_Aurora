@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camere & Suite — Hotel Aurora</title>
+  <meta name="description" content="Scopri le camere e suite dell'Hotel Aurora: singole, doppie, matrimoniali, triple, familiari e suite vista mare.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header scrolled" id="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="imm_hotel/logo.png" alt="Hotel Aurora" class="brand-logo">
+      <div class="brand-text">
+        <span class="brand-name" style="color:var(--sky-deep)">Hotel Aurora</span>
+        <span class="brand-stars">★★★★</span>
+      </div>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Menu">☰</button>
+    <nav id="site-nav" class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="camere.html" class="active">Camere</a></li>
+        <li><a href="ristorante.html">Ristorante</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="contatti.html">Contatti</a></li>
+        <li><a href="contatti.html" class="nav-cta">Prenota</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<div style="background: linear-gradient(135deg, var(--sky-deep), #2a5a7a); padding: 100px 0 56px; margin-bottom: 0;">
+  <div class="container">
+    <span class="label" style="color: var(--gold);">Dove soggiornare</span>
+    <h1 style="font-size: clamp(2.2rem, 5vw, 3.5rem); color: white; margin: 8px 0 12px;">Camere & Suite</h1>
+    <p style="color: rgba(255,255,255,0.72); font-size: 1.05rem; max-width: 500px;">
+      Ogni camera è un invito a lasciarsi cullare dal suono del mare. Scegli quella che fa per te.
+    </p>
+  </div>
+</div>
+
+<!-- MAIN -->
+<main class="section">
+  <div class="container">
+
+    <!-- FILTRO -->
+    <div class="camere-filter fade-up">
+      <span class="filter-label">Filtra per ospiti:</span>
+      <button class="filter-btn active" data-filter="all">Tutte le camere</button>
+      <button class="filter-btn" data-filter="1">👤 1 persona</button>
+      <button class="filter-btn" data-filter="2">👥 2 persone</button>
+      <button class="filter-btn" data-filter="3">👥 3 persone</button>
+      <button class="filter-btn" data-filter="4">👨‍👩‍👧‍👦 4 persone</button>
+    </div>
+
+    <!-- CAMERE GRID -->
+    <div class="camere-grid">
+
+      <!-- Singola -->
+      <div class="camera-card fade-up" data-id="singola" data-ospiti="1">
+        <div class="camera-img-wrap">
+          <img src="imm_hotel/camere/camera_singola.png" alt="Camera Singola">
+          <span class="camera-badge">1 Ospite</span>
+        </div>
+        <div class="camera-body">
+          <h3>Camera Singola</h3>
+          <p class="camera-desc">Accogliente e curata, con vista sul giardino. Perfetta per chi viaggia da solo.</p>
+          <div class="camera-meta">
+            <span class="meta-item"><span>📐</span> 18 m²</span>
+            <span class="meta-item"><span>🛏️</span> Letto singolo</span>
+            <span class="meta-item"><span>🌿</span> Vista giardino</span>
+          </div>
+          <div class="camera-footer">
+            <div class="camera-price">
+              <span class="price">€ 85</span>
+              <span class="per-notte">/ notte</span>
+            </div>
+            <span class="btn btn-ghost" style="font-size:0.82rem; padding:8px 16px;">Dettagli →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Doppia -->
+      <div class="camera-card fade-up" data-id="doppia" data-ospiti="2" style="transition-delay:.05s">
+        <div class="camera-img-wrap">
+          <img src="imm_hotel/camere/camera_doppia.png" alt="Camera Doppia">
+          <span class="camera-badge">2 Ospiti</span>
+        </div>
+        <div class="camera-body">
+          <h3>Camera Doppia</h3>
+          <p class="camera-desc">Due letti singoli con vista parziale sul mare. Ideale per amici o colleghi.</p>
+          <div class="camera-meta">
+            <span class="meta-item"><span>📐</span> 22 m²</span>
+            <span class="meta-item"><span>🛏️</span> 2 letti singoli</span>
+            <span class="meta-item"><span>🌊</span> Vista mare parziale</span>
+          </div>
+          <div class="camera-footer">
+            <div class="camera-price">
+              <span class="price">€ 140</span>
+              <span class="per-notte">/ notte</span>
+            </div>
+            <span class="btn btn-ghost" style="font-size:0.82rem; padding:8px 16px;">Dettagli →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Matrimoniale -->
+      <div class="camera-card fade-up" data-id="matrimoniale" data-ospiti="2" style="transition-delay:.10s">
+        <div class="camera-img-wrap">
+          <img src="imm_hotel/camere/camera_matrimoniale.png" alt="Camera Matrimoniale">
+          <span class="camera-badge">Vista Mare</span>
+        </div>
+        <div class="camera-body">
+          <h3>Camera Matrimoniale</h3>
+          <p class="camera-desc">King size, balcone vista mare, vasca idromassaggio. La scelta romantica per eccellenza.</p>
+          <div class="camera-meta">
+            <span class="meta-item"><span>📐</span> 26 m²</span>
+            <span class="meta-item"><span>🛏️</span> King Size</span>
+            <span class="meta-item"><span>🌊</span> Vista mare</span>
+          </div>
+          <div class="camera-footer">
+            <div class="camera-price">
+              <span class="price">€ 165</span>
+              <span class="per-notte">/ notte</span>
+            </div>
+            <span class="btn btn-ghost" style="font-size:0.82rem; padding:8px 16px;">Dettagli →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Suite -->
+      <div class="camera-card fade-up" data-id="suite" data-ospiti="2" style="transition-delay:.15s">
+        <div class="camera-img-wrap">
+          <img src="imm_hotel/camere/suite_vista_mare.png" alt="Suite Vista Mare">
+          <span class="camera-badge" style="background: var(--gold-mid); color: white;">Suite</span>
+        </div>
+        <div class="camera-body">
+          <h3>Suite Vista Mare</h3>
+          <p class="camera-desc">La nostra ospitalità al massimo. 52 m² con terrazza privata e vista panoramica.</p>
+          <div class="camera-meta">
+            <span class="meta-item"><span>📐</span> 52 m²</span>
+            <span class="meta-item"><span>🛏️</span> King Premium</span>
+            <span class="meta-item"><span>🌊</span> Vista panoramica</span>
+          </div>
+          <div class="camera-footer">
+            <div class="camera-price">
+              <span class="price">€ 280</span>
+              <span class="per-notte">/ notte</span>
+            </div>
+            <span class="btn btn-ghost" style="font-size:0.82rem; padding:8px 16px;">Dettagli →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tripla -->
+      <div class="camera-card fade-up" data-id="tripla" data-ospiti="3" style="transition-delay:.20s">
+        <div class="camera-img-wrap">
+          <img src="imm_hotel/camere/camera_tripla.png" alt="Camera Tripla">
+          <span class="camera-badge">3 Ospiti</span>
+        </div>
+        <div class="camera-body">
+          <h3>Camera Tripla</h3>
+          <p class="camera-desc">Matrimoniale più singolo aggiuntivo, vista giardino mediterraneo. Versatile e spaziosa.</p>
+          <div class="camera-meta">
+            <span class="meta-item"><span>📐</span> 30 m²</span>
+            <span class="meta-item"><span>🛏️</span> Matrimoniale + Singolo</span>
+            <span class="meta-item"><span>🌿</span> Vista giardino</span>
+          </div>
+          <div class="camera-footer">
+            <div class="camera-price">
+              <span class="price">€ 200</span>
+              <span class="per-notte">/ notte</span>
+            </div>
+            <span class="btn btn-ghost" style="font-size:0.82rem; padding:8px 16px;">Dettagli →</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Familiare -->
+      <div class="camera-card fade-up" data-id="familiare" data-ospiti="4" style="transition-delay:.25s">
+        <div class="camera-img-wrap">
+          <img src="imm_hotel/camere/camera_famigliare.png" alt="Camera Familiare">
+          <span class="camera-badge">4 Ospiti</span>
+        </div>
+        <div class="camera-body">
+          <h3>Camera Familiare</h3>
+          <p class="camera-desc">44 m², due camere comunicanti e 2 bagni. La soluzione perfetta per le famiglie.</p>
+          <div class="camera-meta">
+            <span class="meta-item"><span>📐</span> 44 m²</span>
+            <span class="meta-item"><span>🛏️</span> Matr. + 2 Singoli</span>
+            <span class="meta-item"><span>🌊</span> Vista mare laterale</span>
+          </div>
+          <div class="camera-footer">
+            <div class="camera-price">
+              <span class="price">€ 240</span>
+              <span class="per-notte">/ notte</span>
+            </div>
+            <span class="btn btn-ghost" style="font-size:0.82rem; padding:8px 16px;">Dettagli →</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- /camere-grid -->
+
+    <!-- NOTE INFORMATIVE -->
+    <div class="fade-up" style="margin-top: 48px; background: var(--sky); border-radius: var(--radius); padding: 28px 32px; display: flex; gap: 16px; align-items: flex-start;">
+      <span style="font-size: 1.4rem; flex-shrink:0;">ℹ️</span>
+      <div>
+        <p style="margin:0; font-size: 0.9rem; color: var(--sky-deep); line-height: 1.7;">
+          <strong>Colazione inclusa</strong> nel prezzo. · Tutti i piani sono raggiungibili con <strong>ascensore</strong>. · 
+          Check-in dalle 14:00, check-out entro le 11:00. · Animali ammessi su richiesta (supplemento). · 
+          Per tariffe speciali, soggiorni prolungati o eventi, <a href="contatti.html" style="color: var(--sky-deep); font-weight:600;">contattaci</a>.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<!-- ═══ MODAL CAMERA ═══ -->
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <img class="modal-img" id="modal-img" src="" alt="">
+    <div class="modal-body">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <button class="modal-close" id="modal-close" aria-label="Chiudi">✕</button>
+      </div>
+      <p class="modal-desc" id="modal-desc"></p>
+
+      <div class="modal-specs" id="modal-specs"></div>
+
+      <div class="modal-amenities">
+        <h4>Dotazioni incluse</h4>
+        <div class="amenities-list" id="modal-amenities"></div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-price">
+          <span class="price" id="modal-price"></span>
+          <span class="per-notte"> / notte · Colazione inclusa</span>
+        </div>
+        <a href="contatti.html" class="btn btn-gold" id="modal-book-btn">
+          Prenota questa camera →
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-brand-name">Hotel Aurora</span>
+        <span class="footer-stars">★ ★ ★ ★</span>
+        <p>Un angolo di paradiso sulla Riviera Ligure. Ospitalità, eleganza e vista mare da oltre trent'anni.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigazione</h4>
+        <a href="camere.html">Camere & Suite</a>
+        <a href="ristorante.html">Ristorante</a>
+        <a href="galleria.html">Galleria Foto</a>
+        <a href="contatti.html">Contatti</a>
+      </div>
+      <div class="footer-col">
+        <h4>Informazioni</h4>
+        <p>Via Aurora, 14<br>Riviera Ligure, GE</p>
+        <p>+39 010 123 4567</p>
+        <p>info@hotelauroraliguria.it</p>
+      </div>
+      <div class="footer-col">
+        <h4>Orari</h4>
+        <p>Check-in: 14:00 – 22:00</p>
+        <p>Check-out: entro le 11:00</p>
+        <p>Reception 24h</p>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> Hotel Aurora · Tutti i diritti riservati</span>
+      <span>P.IVA 01234567890</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
