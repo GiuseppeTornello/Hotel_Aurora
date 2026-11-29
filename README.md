@@ -8,7 +8,7 @@ The project was developed to experiment with website structure, styling, interac
 
 You can visit the website here:
 
-**[Hotel Aurora – Live Website](https://GiuseppeTornello.github.io/hotel-aurora/)**
+**[Hotel Aurora – Live Website](https://giuseppetornello.github.io/Hotel_Aurora/)**
 
 ## Technologies
 
