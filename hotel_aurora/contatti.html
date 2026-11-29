@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contatti & Prenotazioni — Hotel Aurora</title>
+  <meta name="description" content="Contatta l'Hotel Aurora per prenotazioni, informazioni e disponibilità. Siamo sulla Riviera Ligure.">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .form-group { margin-bottom: 20px; }
+    .form-label {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 7px;
+    }
+    .form-input, .form-select, .form-textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-family: "DM Sans", sans-serif;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: white;
+      transition: border-color 0.2s, box-shadow 0.2s;
+      outline: none;
+    }
+    .form-input:focus, .form-select:focus, .form-textarea:focus {
+      border-color: var(--sky-mid);
+      box-shadow: 0 0 0 3px rgba(122,184,216,0.18);
+    }
+    .form-textarea { min-height: 120px; resize: vertical; }
+    .form-row { display: grid; gap: 16px; }
+    .form-success {
+      display: none;
+      background: #e8f8f0;
+      border: 1.5px solid #52c48a;
+      border-radius: var(--radius-sm);
+      padding: 16px 20px;
+      color: #1a6640;
+      font-size: 0.92rem;
+      margin-top: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header scrolled" id="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">
+      <img src="imm_hotel/logo.png" alt="Hotel Aurora" class="brand-logo">
+      <div class="brand-text">
+        <span class="brand-name" style="color:var(--sky-deep)">Hotel Aurora</span>
+        <span class="brand-stars">★★★★</span>
+      </div>
+    </a>
+    <button id="nav-toggle" class="nav-toggle" aria-label="Menu">☰</button>
+    <nav id="site-nav" class="site-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="camere.html">Camere</a></li>
+        <li><a href="ristorante.html">Ristorante</a></li>
+        <li><a href="galleria.html">Galleria</a></li>
+        <li><a href="contatti.html" class="active">Contatti</a></li>
+        <li><a href="contatti.html" class="nav-cta">Prenota</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<div style="background: linear-gradient(135deg, var(--sky-deep), #2a5a7a); padding: 100px 0 56px;">
+  <div class="container">
+    <span class="label" style="color: var(--gold);">Siamo a tua disposizione</span>
+    <h1 style="font-size: clamp(2.2rem, 5vw, 3.5rem); color: white; margin: 8px 0 12px;">Contatti & Prenotazioni</h1>
+    <p style="color: rgba(255,255,255,0.72); font-size: 1.05rem; max-width: 500px;">
+      Scrivici o chiamaci. Il nostro team risponde entro poche ore e ti aiuterà a trovare la soluzione ideale.
+    </p>
+  </div>
+</div>
+
+<main>
+
+  <!-- INFO + FORM -->
+  <section class="section">
+    <div class="container">
+
+      <div style="display: grid; gap: 48px;" id="main-grid">
+
+        <!-- COLONNA INFO -->
+        <div>
+          <span class="label">Dove siamo</span>
+          <h2 class="section-title fade-up">Informazioni utili</h2>
+          <div class="title-line"></div>
+
+          <div class="contatti-grid" style="margin-top: 32px;">
+
+            <div class="info-card fade-up">
+              <div class="info-icon">📍</div>
+              <div>
+                <h3>Indirizzo</h3>
+                <p>Via Aurora, 14<br>Riviera Ligure, GE 16100</p>
+              </div>
+            </div>
+
+            <div class="info-card fade-up" style="transition-delay:.06s">
+              <div class="info-icon">📞</div>
+              <div>
+                <h3>Telefono</h3>
+                <p><a href="tel:+390101234567">+39 010 123 4567</a></p>
+              </div>
+            </div>
+
+            <div class="info-card fade-up" style="transition-delay:.12s">
+              <div class="info-icon">✉️</div>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:info@hotelauroraliguria.it">info@hotelauroraliguria.it</a></p>
+              </div>
+            </div>
+
+            <div class="info-card fade-up" style="transition-delay:.18s">
+              <div class="info-icon">🕐</div>
+              <div>
+                <h3>Reception</h3>
+                <p>Aperta 24 ore su 24<br>7 giorni su 7</p>
+              </div>
+            </div>
+
+            <div class="info-card fade-up" style="transition-delay:.24s">
+              <div class="info-icon">🛏️</div>
+              <div>
+                <h3>Check-in / Check-out</h3>
+                <p>Check-in: 14:00 – 22:00<br>Check-out: entro le 11:00<br><small style="color:var(--muted)">Early/Late check-in su richiesta</small></p>
+              </div>
+            </div>
+
+            <div class="info-card fade-up" style="transition-delay:.30s">
+              <div class="info-icon">🚗</div>
+              <div>
+                <h3>Parcheggio</h3>
+                <p>Privato e gratuito<br>Videosorvegliato 24h<br>Accesso diretto dall'hotel</p>
+              </div>
+            </div>
+
+            <div class="info-card fade-up" style="transition-delay:.36s">
+              <div class="info-icon">🐾</div>
+              <div>
+                <h3>Animali domestici</h3>
+                <p>Ammessi su richiesta<br>Supplemento: €15/notte<br>Max 10 kg</p>
+              </div>
+            </div>
+
+            <div class="info-card fade-up" style="transition-delay:.42s">
+              <div class="info-icon">💳</div>
+              <div>
+                <h3>Pagamenti accettati</h3>
+                <p>Carte di credito/debito<br>Bancomat · Contanti<br>Bonifico bancario</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- COLONNA FORM -->
+        <div class="fade-up" style="transition-delay:.1s">
+          <span class="label">Richiedi disponibilità</span>
+          <h2 class="section-title">Invia una richiesta</h2>
+          <div class="title-line"></div>
+          <p style="color:var(--muted); font-size:0.92rem; margin-bottom:32px; margin-top:8px;">
+            Compila il modulo e ti risponderemo entro 24 ore con disponibilità e offerte dedicate.
+          </p>
+
+          <form id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-row" style="grid-template-columns: 1fr 1fr;">
+              <div class="form-group">
+                <label class="form-label" for="nome">Nome *</label>
+                <input class="form-input" type="text" id="nome" name="nome" placeholder="Mario" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="cognome">Cognome *</label>
+                <input class="form-input" type="text" id="cognome" name="cognome" placeholder="Rossi" required>
+              </div>
+            </div>
+
+            <div class="form-row" style="grid-template-columns: 1fr 1fr;">
+              <div class="form-group">
+                <label class="form-label" for="email">Email *</label>
+                <input class="form-input" type="email" id="email" name="email" placeholder="mario@email.it" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="telefono">Telefono</label>
+                <input class="form-input" type="tel" id="telefono" name="telefono" placeholder="+39 000 000 0000">
+              </div>
+            </div>
+
+            <div class="form-row" style="grid-template-columns: 1fr 1fr;">
+              <div class="form-group">
+                <label class="form-label" for="checkin">Data Check-in *</label>
+                <input class="form-input" type="date" id="checkin" name="checkin" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="checkout">Data Check-out *</label>
+                <input class="form-input" type="date" id="checkout" name="checkout" required>
+              </div>
+            </div>
+
+            <div class="form-row" style="grid-template-columns: 1fr 1fr;">
+              <div class="form-group">
+                <label class="form-label" for="ospiti">Numero ospiti *</label>
+                <select class="form-select" id="ospiti" name="ospiti" required>
+                  <option value="">Seleziona…</option>
+                  <option value="1">1 persona</option>
+                  <option value="2">2 persone</option>
+                  <option value="3">3 persone</option>
+                  <option value="4">4 persone</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="camera">Tipo di camera</label>
+                <select class="form-select" id="camera" name="camera">
+                  <option value="">Nessuna preferenza</option>
+                  <option value="singola">Camera Singola</option>
+                  <option value="doppia">Camera Doppia</option>
+                  <option value="matrimoniale">Camera Matrimoniale</option>
+                  <option value="suite">Suite Vista Mare</option>
+                  <option value="tripla">Camera Tripla</option>
+                  <option value="familiare">Camera Familiare</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="messaggio">Richieste particolari</label>
+              <textarea class="form-textarea" id="messaggio" name="messaggio" placeholder="Anniversario, allergie alimentari, accessibilità, culla per neonato…"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-gold" style="width:100%; justify-content:center; padding:15px;">
+              Invia richiesta →
+            </button>
+
+            <div class="form-success" id="form-success">
+              ✅ <strong>Richiesta inviata!</strong> Ti risponderemo entro 24 ore all'indirizzo email indicato. Grazie per aver scelto Hotel Aurora.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAPPA -->
+  <section class="section-sm" style="background: white;">
+    <div class="container">
+      <div class="fade-up">
+        <span class="label">Come raggiungerci</span>
+        <h2 class="section-title" style="margin-bottom: 28px;">Siamo sulla Riviera Ligure</h2>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=riviera+ligure+genova&output=embed"
+            loading="lazy"
+            title="Posizione Hotel Aurora"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div style="margin-top: 24px; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+          <div style="background: var(--sky); border-radius: var(--radius-sm); padding: 16px 20px;">
+            <p style="margin:0; font-size:0.85rem; color:var(--sky-deep);"><strong>🚂 In treno</strong><br>Stazione di Genova Brignole, poi navetta o taxi (20 min)</p>
+          </div>
+          <div style="background: var(--sky); border-radius: var(--radius-sm); padding: 16px 20px;">
+            <p style="margin:0; font-size:0.85rem; color:var(--sky-deep);"><strong>✈️ In aereo</strong><br>Aeroporto C. Colombo di Genova (30 min). Transfer disponibile su richiesta.</p>
+          </div>
+          <div style="background: var(--sky); border-radius: var(--radius-sm); padding: 16px 20px;">
+            <p style="margin:0; font-size:0.85rem; color:var(--sky-deep);"><strong>🚗 In auto</strong><br>Autostrada A7/A10. Parcheggio privato gratuito all'hotel.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="footer-brand-name">Hotel Aurora</span>
+        <span class="footer-stars">★ ★ ★ ★</span>
+        <p>Un angolo di paradiso sulla Riviera Ligure. Ospitalità, eleganza e vista mare da oltre trent'anni.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigazione</h4>
+        <a href="camere.html">Camere & Suite</a>
+        <a href="ristorante.html">Ristorante</a>
+        <a href="galleria.html">Galleria Foto</a>
+        <a href="contatti.html">Contatti</a>
+      </div>
+      <div class="footer-col">
+        <h4>Informazioni</h4>
+        <p>Via Aurora, 14<br>Riviera Ligure, GE</p>
+        <p>+39 010 123 4567</p>
+        <p>info@hotelauroraliguria.it</p>
+      </div>
+      <div class="footer-col">
+        <h4>Orari</h4>
+        <p>Check-in: 14:00 – 22:00</p>
+        <p>Check-out: entro le 11:00</p>
+        <p>Reception 24h</p>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <span>© <span class="footer-year"></span> Hotel Aurora · Tutti i diritti riservati</span>
+      <span>P.IVA 01234567890</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+<script>
+  // Layout 2 colonne su desktop
+  const grid = document.getElementById("main-grid");
+  if (window.innerWidth >= 900) {
+    grid.style.gridTemplateColumns = "1fr 1fr";
+  }
+  window.addEventListener("resize", () => {
+    grid.style.gridTemplateColumns = window.innerWidth >= 900 ? "1fr 1fr" : "1fr";
+  });
+
+  // Pre-popola la camera dal parametro URL (proveniente dal modal camere)
+  const params = new URLSearchParams(window.location.search);
+  const cameraParam = params.get("camera");
+  if (cameraParam) {
+    const sel = document.getElementById("camera");
+    if (sel) {
+      const nomi = {
+        "Camera Singola": "singola",
+        "Camera Doppia": "doppia",
+        "Camera Matrimoniale": "matrimoniale",
+        "Suite Vista Mare": "suite",
+        "Camera Tripla": "tripla",
+        "Camera Familiare": "familiare"
+      };
+      const val = nomi[cameraParam];
+      if (val) sel.value = val;
+    }
+  }
+
+  // Gestione submit form (demo - mostra messaggio di successo)
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    const success = document.getElementById("form-success");
+    success.style.display = "block";
+    e.target.querySelector("button[type=submit]").disabled = true;
+    e.target.querySelector("button[type=submit]").textContent = "Richiesta inviata ✓";
+  }
+
+  // Date minime (non permettere date passate)
+  const today = new Date().toISOString().split("T")[0];
+  document.getElementById("checkin").min  = today;
+  document.getElementById("checkout").min = today;
+  document.getElementById("checkin").addEventListener("change", (e) => {
+    document.getElementById("checkout").min = e.target.value;
+  });
+</script>
+</body>
+</html>
